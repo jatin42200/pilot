@@ -1,0 +1,75 @@
+ /* ------------------ye saare ke saare element selector----------------------*/
+ /* li{ 
+    background-color: brown;
+} */
+/* saare div pe apply hoga jo jo bhi html page pe present hai */
+/* div{
+    border: solid;
+}
+p{
+    font-size:xx-large;
+}  */
+
+
+
+/*--------------------------------- ID Selector------------------------------- */
+
+/* **********id shoul be unique */
+/* #beautycolor{
+    background-color: antiquewhite;
+}
+#fontincrease{
+    font-size:xx-large;
+} */
+
+
+
+
+/*--------------------------------- class Selector------------------------------- */
+
+/* .change{
+    background-color: bisque;
+} */
+
+
+
+
+
+
+/*--------------------------------- attribute Selector------------------------------- */
+
+/* a[href='http://google.com']{
+    background-color: aquamarine;
+}
+input[type="text"]{
+    border: 3px solid chartreuse;
+}
+input[disabled]{
+    font-size: 20px;
+    background: aquamarine;
+} */
+ 
+
+
+
+
+
+/*--------------------------------- universal Selector------------------------------- */ 
+/* *{
+    border: 1px solid black;
+} */
+
+
+
+
+
+body{
+    border: 10px solid crimson;
+}
+
+
+/* --------------------------------------advanced selector--------------------------------- */
+
+
+
+

@@ -1,0 +1,105 @@
+ /*------------------------------------------------hover---------------------------------------------  */
+
+/* 
+ h1{
+    background-color: green;
+}
+h1:hover{
+    background-color: bisque;
+}
+input:hover{
+    background-color: aquamarine;
+    border:3px solid yellowgreen
+} */
+
+
+
+
+
+
+
+/* --------------------------------------------------active--------------------------------------------   */
+
+ /* a[href="http://wikipedia.com"]:active{
+    color:blue;
+}  */
+
+
+
+
+
+
+
+
+/* ------------------------------------------------visited--------------------------------------------    */
+
+/* a[href="http://reddit.com"]:visited{
+    color:rgb(128, 105, 0);}
+
+
+    a[href="http://wikipedia.com"]:visited{
+    color:rgb(58, 0, 128);} */
+
+
+
+
+
+
+
+
+
+    /* ------------------------------------------------focus-------------------------------------------    */
+
+    
+     /* input{
+        background-color: rgb(39, 150, 44);
+    } */
+    /* ye focus karte hai tab change hota hai focus matlab jab ham input pe click karke uspe kaam krte hai */
+    /* input:focus{
+        background-color: burlywood;
+    } */
+    /* ye cursior ke liye hai mouse jaha jayega udhar ki jagah change ho jaayegi  */
+    /* input:hover{
+        background-color: blue;
+    }  */
+
+
+
+
+
+
+
+
+/* -------------------------------------------------nth of type------------------------------------------- */
+
+/* li:nth-of-type(odd)
+{
+color: red;
+}
+
+
+li:nth-of-type(even)
+{
+color: rgb(8, 72, 36);
+}
+
+
+li:nth-of-type(2)
+{
+color: rgb(35, 8, 151);
+} */
+
+
+/* li:last-child
+{
+color: rgb(201, 48, 150);
+}
+li:first-child
+{
+color: rgb(28, 161, 43);
+} */
+/* ye 6 bala system shuru ke 5 chode ga or 3n bala system har teesre pe bakchodi apply karega */
+/* li:nth-of-type(3n+6)
+{
+    background-color: black;
+} */

@@ -1,0 +1,30 @@
+ /*----------------------------- this is child baali bakchodi------------------------- */
+
+ /* section>div>p{
+    color: brown;
+} */
+
+
+
+
+
+
+/* -----------------------------this is sibling baaali bakchodi----------------------- */
+
+/* article+section{
+    background-color: yellow;
+} */
+/* section+article{
+    background-color: aquamarine;
+} */
+
+
+
+
+
+
+/* -----------------------------this is general sibling baaali bakchodi----------------------- */
+/* ---------- from top to bottam ---------- */
+section~article{
+    background-color: aquamarine;
+}
